@@ -538,6 +538,7 @@ font-weight: 500;
 line-height: 40px;
 letter-spacing: 0%;
 text-align: left;
+padding: auto 140px ;
 }
 
 .footer-info-container {
@@ -565,4 +566,7 @@ height: 80px;
     display: flex;
     justify-content: space-around;
     margin-top: 98px ;
+}
+footer .footer-center {
+
 }
