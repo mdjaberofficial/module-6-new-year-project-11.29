@@ -1,0 +1,568 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#hero {
+    background: linear-gradient(0.00deg, rgba(7, 2, 17, 1),rgba(7, 2, 17, 0) 100%), url("../images/Banner\ Image.png");
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    max-height: 600px;
+    max-width: 1320px;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:50px auto;
+}
+
+.hero-title {
+color: rgba(255, 255, 255, 1);
+
+font-family: Merriweather;
+font-size: 72px;
+font-weight: 900;
+line-height: 63px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.hero-subtitle {
+color: rgba(255, 255, 255, 1);
+font-family: Merriweather;
+font-size: 32px;
+font-weight: 400;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+
+#hero2 {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    width: 802.9px;
+    height: 806px;
+    margin:50px auto;
+}
+.hero2-discount{
+color: rgba(255, 0, 0, 1);
+
+font-family: Inter;
+font-size: 88px;
+font-weight: 700;
+line-height: 106px;
+letter-spacing: 0%;
+text-align: center;
+}
+.hero2-description{
+color: rgba(255, 0, 0, 1);
+
+font-family: Inter;
+font-size: 24px;
+font-weight: 500;
+line-height: 29px;
+letter-spacing: 0%;
+text-align: center;
+}
+.hero2-category {
+color: rgba(7, 2, 17, 1);
+
+font-family: Inter;
+font-size: 48px;
+font-weight: 700;
+line-height: 58px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+#hero3 {
+border-radius: 16px;
+background: linear-gradient(90.00deg, rgba(7, 2, 17, 1),rgba(7, 2, 17, 0) 100%), url("../images/Vectorrr.png");
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+max-width: 1320px;
+max-height: 600px;
+width: 100%;
+height: 600px;
+margin:50px auto;
+}
+
+
+
+.hero3-title {
+color: rgba(255, 255, 255, 1);
+
+font-family: Merriweather;
+font-size: 64px;
+font-weight: 900;
+line-height: 88px;
+letter-spacing: 11%;
+text-align: left;
+padding: 126px 552px 24px 126px;
+}
+.hero3-description {
+color: rgba(255, 255, 255, 0.8);
+
+font-family: Inter;
+font-size: 18px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: left;
+padding: 0px 497px 48px 126px;
+}
+
+.hero3-btn {
+background-color: transparent;
+border: none;
+color: rgba(255, 255, 255, 1);
+font-family: Inter;
+font-size: 20px;
+font-weight: 700;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase; 
+margin: 0 1059px 142px 158px ;
+cursor: pointer;
+}
+
+#hero4{
+    border-radius: 16px;
+background: linear-gradient(180.00deg, rgba(255, 0, 0, 0.1),rgba(255, 0, 0, 0) 100%);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+/* Vector */
+width: 1320px;
+height: 482px;
+display: flex;
+align-items: center;
+text-align: center;
+flex-direction: column;
+justify-content: center;
+
+gap: 10px;
+}
+
+.place, .date, .time {
+    display: flex;
+    font-family: Inter;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.hero4-btn {
+padding: 16px 32px 16px 32px;
+border: none;
+border-radius: 8px;
+background: rgba(255, 0, 0, 1);
+color: rgba(255, 255, 255, 1);
+margin-top: 64px;
+}
+
+.hero4red {
+    color: rgba(255, 0, 0, 1) ;
+    padding-right: 10px;
+}
+
+
+ #hero5 {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    /* Group 48 */
+    width: 1320px;
+    height: 463px;
+    margin:50px auto;
+}
+
+.hero5p1 {
+color: rgba(255, 0, 0, 1);
+
+font-family: Inter;
+font-size: 24px;
+font-weight: 500;
+line-height: 29px;
+letter-spacing: 0%;
+text-align: center;
+/* NEW BEST OFFER */
+width: 207px;
+height: 29px;
+}
+
+.hero5h1 {
+color: rgba(7, 2, 17, 1);
+
+font-family: Merriweather;
+font-size: 48px;
+font-weight: 900;
+line-height: 60px;
+letter-spacing: 0%;
+text-align: left;
+text-transform: capitalize;
+/* Coming Soon */
+width: 328px;
+height: 60px;
+}
+
+.hero5p2 {
+color: rgba(7, 2, 17, 0.6);
+
+font-family: Inter;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: left;
+/* Dolor sit amet consectetur. Consequat eget consectetur maecenas sed molestie malesuada. Ipsum sed sodales risus ut pellentesque vel euismod. */
+width: 393px;
+height: 128px;
+}
+
+.hero5h1a{
+color: rgba(255, 0, 0, 1);
+
+font-family: Inter;
+font-size: 48px;
+font-weight: 700;
+line-height: 58px;
+letter-spacing: 0%;
+text-align: left;
+/* 2024 */
+width: 126px;
+height: 58px;
+}
+.hero5p1a{
+color: rgba(7, 2, 17, 0.6);
+
+font-family: Inter;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: left;
+/* Dolor sit amet consectetur. Consequat eget consectetur maecenas sed. */
+width: 276px;
+height: 96px;
+}
+
+.center-circle-container img {
+    
+    border-radius: 50%;
+    object-fit: cover;
+    box-sizing: border-box;
+    border: 15px solid rgba(255, 0, 0, 1); /* Example: 5px solid blue border */
+    /* Ellipse 2 */
+    width: 463px;
+    height: 463px;
+    padding: 49px;
+    }
+
+    #hero6 {
+        /* Group 84 */
+    width: 1320px;
+    height: 986.07px;
+    margin: 50px auto;
+    }
+
+    .hero6-p{
+    color: rgba(7, 2, 17, 1);
+
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 29px;
+    letter-spacing: 0%;
+    text-align: left;
+    }
+    .hero6-h{
+    font-family: Merriweather;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 91px;
+    letter-spacing: 0%;
+    text-align: center;
+    }
+    .hero6-p2{
+    color: rgba(7, 2, 17, 0.6);
+
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+        }
+
+   .hero6-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 1068px;
+    height: 260px;
+   }
+
+  
+
+   .promotion-banner-from-images {
+    position: relative;
+    width: 1320px; /* Adjust based on your desired banner width */
+    height: 662px; /* Adjust based on your desired banner height */
+    margin: 20px auto;
+    overflow: hidden;
+    background-color: #ffffff; /* A neutral background if images don't cover everything */
+}
+
+/* --- Top Section with Gift Box and Discount --- */
+.top-section-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70%; /* Roughly the height of the white background in your original */
+    overflow: hidden; /* Ensure images don't spill out */
+    z-index: 3;
+}
+
+.gift-box-confetti-image {
+    position: absolute;
+    bottom: -15%; /* Adjust to position the gift box correctly relative to the top section */
+    left: 25%;
+    transform: translateX(-50%);
+    width: 80%; /* Adjust size as needed */
+    height: auto;
+    max-height: 100%;
+    object-fit: contain; /* Ensures the image scales well */
+    z-index: 3; /* Ensure it's on top */
+}
+
+.discount-label-image {
+    position: absolute;
+    top: 35%; /* Adjust as needed */
+    right: 20%; /* Adjust as needed */
+    width: 180px; /* Adjust size to match the original */
+    height: auto;
+    transform: rotate(10deg); /* Apply the slight rotation from the original */
+    z-index: 2; /* Ensure it's on top */
+}
+
+/* --- Bottom Section with Red Banner --- */
+.bottom-section-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30%; /* Roughly the height of the red banner in your original */
+    overflow: hidden;
+    z-index: 1;
+}
+
+.red-banner-background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Covers the area, cropping if necessary */
+    display: block; /* Removes extra space below the image */
+    z-index: 1;
+}
+
+
+#hero7 {
+    width: 1320px;
+    margin: 0 auto;
+}
+
+#hero7 .hero7-info .hero7subtitle {
+color: rgba(255, 0, 0, 1);
+
+font-family: Inter;
+font-size: 24px;
+font-weight: 500;
+line-height: 29px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+#hero7 .hero7-info .hero7title {
+color: rgba(7, 2, 17, 1);
+
+font-family: Merriweather;
+font-size: 48px;
+font-weight: 900;
+line-height: 60px;
+letter-spacing: 0%;
+text-align: left;
+text-transform: capitalize;
+}
+
+#hero7 .hero7-info .hero7description {
+color: rgba(7, 2, 17, 0.6);
+
+font-family: Inter;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: left;
+width: 896px;
+}
+
+.hero7-pictures {
+    margin-top: 48px;
+}
+
+#hero8 {
+    width: 1320px;
+    height: 616px;
+    margin: 0 auto;
+    border-radius: 16px;
+    background: rgba(255, 0, 0, 0.05);
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero8 .hero8title {
+color: rgba(7, 2, 17, 1);
+
+font-family: Merriweather;
+font-size: 48px;
+font-weight: 900;
+line-height: 60px;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+/* Subscribe Newsletter */
+width: 512px;
+height: 60px;
+}
+#hero8 .hero8subtitle {
+color: rgba(7, 2, 17, 0.6);
+
+font-family: Inter;
+font-size: 20px;
+font-weight: 400;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+/* Dolor sit amet consectetur. Consequat eget consectetur maecenas sed molestie malesuada. Ipsum sed sodales risus ut pellentesque vel euismod. */
+width: 896px;
+height: 64px;
+}
+
+#hero img{
+    width: 150px;
+    height: 150px;
+}
+
+
+/* The Input Field + Button Group */
+.subscribe-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 5px; /* Creates the spacing between button and input edge */
+    border-radius: 50px; /* Makes the pill shape */
+    max-width: 480px;
+    margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Very subtle shadow */
+}
+
+/* The text input */
+.subscribe-form input {
+    border: none;
+    background: transparent;
+    padding: 15px 25px;
+    font-size: 16px;
+    flex-grow: 1; /* Takes up remaining space */
+    color: #333;
+    outline: none; /* Removes default browser outline */
+}
+
+.subscribe-form input::placeholder {
+    color: #aaa;
+}
+
+/* The Red Button */
+.subscribe-form button {
+    background-color: #FF0000; /* Bright Red */
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 50px; /* Pill shape for the button */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: #cc0000;
+}
+
+footer {
+ background: rgba(7, 2, 17, 1);
+ /* Rectangle 10 */
+width: 1600px;
+height: 609px;
+}
+
+footer p{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Inter;
+font-size: 24px;
+font-weight: 500;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+.footer-info-container {
+    display: flex;
+    gap: 559px;
+    padding-top: 120px;
+    justify-content: center;
+    
+}
+
+.footer-info-container .footer-item-p {
+    /* 44, Big Building Roosevelt Street Beach Gardens Florida 33410 */
+width: 375px;
+height: 80px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 98px;
+    gap: 24px;
+}
+
+.footer-info-container2 {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 98px ;
+}
